@@ -2,7 +2,7 @@
 
 **Web Developer (HTML, CSS, JavaScript) · Learning MERN Stack · C++ & DSA · Data Analysis with SQL, Python & Excel**
 
-I'm a recent graduate looking for entry-level **software engineer** and **web developer** roles. DermaCareAI runs a TensorFlow model behind a Flask and MySQL back-end. ZAYKA is plain HTML, CSS and JavaScript, hosted on GitHub Pages.
+I'm a recent graduate looking for entry-level **software engineer** and **web developer** roles. DermaCareAI is a Flask and MySQL app with two image-classification models. ZAYKA is plain HTML, CSS and JavaScript, hosted on GitHub Pages.
 
 - Currently learning **MongoDB, Express, React and Node.js (MERN)**
 - Practicing **data structures and algorithms in C++**
@@ -44,12 +44,21 @@ I'm a recent graduate looking for entry-level **software engineer** and **web de
 ## Featured Projects
 
 ### 🩺 [DermaCareAI](https://github.com/aaditya-kanthed/ai-skin-disease-prediction)
-AI-based skin lesion classification web app. Users upload a photo and the model sorts it into one of 7 skin conditions, including melanoma and basal cell carcinoma. It was trained on the HAM10000 dataset (10,015 dermoscopic images).
-`Python` `Flask` `MySQL` `TensorFlow/Keras` `Tailwind CSS` `pytest`
+Web app that checks a skin photo with one of two models:
+
+- **Mole or spot checker:** 7 conditions, including melanoma and basal cell carcinoma, trained on HAM10000 (10,015 dermoscopic images)
+- **Rash checker:** 8 conditions such as acne and eczema, with 84% balanced accuracy in 5-fold cross-validation
+
+Every result comes with a Grad-CAM heatmap of where the model looked, and the app answers "not sure" when its confidence is low. Users keep a private history in MySQL with Chart.js charts, CSV and Excel export, and optional Google sign-in.
+
+`Python` `Flask` `MySQL` `TensorFlow/Keras` `OpenCV` `scikit-learn` `Tailwind CSS` `Chart.js` `pytest`
 > Educational project, not a medical device.
 
 ### 🍛 [ZAYKA: Vegetarian Food Ordering](https://github.com/aaditya-kanthed/zayka-food) · [Live demo](https://aaditya-kanthed.github.io/zayka-food/)
 Responsive food-ordering site with a menu and cart, coupons, an AI meal helper, a weekly meal planner and dark mode.
+
+<a href="https://aaditya-kanthed.github.io/zayka-food/"><img src="assets/zayka.png" alt="ZAYKA home page" width="720"></a>
+
 `HTML` `CSS` `JavaScript` `GitHub Pages`
 
 ---
