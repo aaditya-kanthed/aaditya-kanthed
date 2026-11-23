@@ -44,7 +44,7 @@ I'm a recent graduate looking for entry-level **software engineer** and **web de
 ## Featured Projects
 
 ### 🩺 [DermaCareAI](https://github.com/aaditya-kanthed/ai-skin-disease-prediction)
-AI-based skin lesion classification web app. Users upload an image and get a predicted condition from a deep-learning model.
+AI-based skin lesion classification web app. Users upload a photo and the model sorts it into one of 7 skin conditions, including melanoma and basal cell carcinoma. It was trained on the HAM10000 dataset (10,015 dermoscopic images).
 `Python` `Flask` `MySQL` `TensorFlow/Keras` `Tailwind CSS` `pytest`
 > Educational project, not a medical device.
 
