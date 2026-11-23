@@ -2,16 +2,15 @@
 
 **Web Developer (HTML, CSS, JavaScript) · Learning MERN Stack · C++ & DSA · Data Analysis with SQL, Python & Excel**
 
-I'm a recent graduate looking for entry-level **software engineer / web developer** roles. I like building complete, working products, from responsive front-ends to Python back-ends with machine learning behind them.
+I'm a recent graduate looking for entry-level **software engineer** and **web developer** roles. DermaCareAI runs a TensorFlow model behind a Flask and MySQL back-end. ZAYKA is plain HTML, CSS and JavaScript, hosted on GitHub Pages.
 
-- 🌱 Currently learning: **MongoDB, Express, React, Node.js (MERN)**
-- 🧠 Practicing: **Data Structures & Algorithms in C++**
-- 📊 Also working with: **SQL, Python (pandas) and Excel** for data analysis
-- 🤝 Open to: entry-level roles, internships and collaborating on open-source projects
+- Currently learning **MongoDB, Express, React and Node.js (MERN)**
+- Practicing **data structures and algorithms in C++**
+- Using **SQL, Python (pandas) and Excel** for data analysis
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
@@ -42,7 +41,7 @@ I'm a recent graduate looking for entry-level **software engineer / web develope
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🩺 [DermaCareAI](https://github.com/aaditya-kanthed/ai-skin-disease-prediction)
 AI-based skin lesion classification web app. Users upload an image and get a predicted condition from a deep-learning model.
@@ -55,6 +54,6 @@ Responsive food-ordering site with a menu and cart, coupons, an AI meal helper, 
 
 ---
 
-## 📫 Connect
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadityakanthed)
