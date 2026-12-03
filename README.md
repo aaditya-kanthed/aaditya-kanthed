@@ -57,7 +57,10 @@ Skin-health web app built with Flask and MySQL. Users upload a skin photo, get a
 `Python` `Flask` `MySQL` `scikit-learn` `Tailwind CSS` `Chart.js` `pytest`
 > Educational project, not a medical device.
 
-### 🍛 [ZAYKA: Vegetarian Food Ordering](https://github.com/aaditya-kanthed/zayka-food) · [Live demo](https://aaditya-kanthed.github.io/zayka-food/)
+### 🍛 [ZAYKA: Vegetarian Food Ordering](https://github.com/aaditya-kanthed/zayka-food)
+
+[![Live demo](https://img.shields.io/badge/Live_demo-Open_site-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://aaditya-kanthed.github.io/zayka-food/)
+
 Responsive food-ordering site with a menu and cart, coupons, an AI meal helper, a weekly meal planner and dark mode.
 
 <a href="https://aaditya-kanthed.github.io/zayka-food/"><img src="assets/zayka.png" alt="ZAYKA home page" width="720"></a>
