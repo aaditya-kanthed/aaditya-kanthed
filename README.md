@@ -30,9 +30,6 @@ I'm a recent graduate looking for entry-level **software engineer** and **web de
 **Data & ML**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
@@ -49,7 +46,7 @@ I'm a recent graduate looking for entry-level **software engineer** and **web de
 ### 🩺 [DermaCareAI](https://github.com/aaditya-kanthed/ai-skin-disease-prediction)
 Skin-health web app built with Flask and MySQL. Users upload a skin photo, get a result with plain-English care tips, and keep a private history of past checks. It also has Chart.js charts, CSV and Excel export, optional Google sign-in, and light and dark themes.
 
-`Python` `Flask` `MySQL` `TensorFlow/Keras` `OpenCV` `scikit-learn` `Tailwind CSS` `Chart.js` `pytest`
+`Python` `Flask` `MySQL` `scikit-learn` `Tailwind CSS` `Chart.js` `pytest`
 > Educational project, not a medical device.
 
 ### 🍛 [ZAYKA: Vegetarian Food Ordering](https://github.com/aaditya-kanthed/zayka-food) · [Live demo](https://aaditya-kanthed.github.io/zayka-food/)
