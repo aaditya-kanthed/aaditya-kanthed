@@ -2,7 +2,7 @@
 
 **Web Developer (HTML, CSS, JavaScript) · Learning MERN Stack · C++ & DSA · Data Analysis with SQL, Python & Excel**
 
-I'm a recent graduate looking for entry-level **software engineer** and **web developer** roles. DermaCareAI is a Flask and MySQL app with two image-classification models. ZAYKA is plain HTML, CSS and JavaScript, hosted on GitHub Pages.
+I'm a recent graduate looking for entry-level **software engineer** and **web developer** roles. DermaCareAI is a Flask and MySQL web app. ZAYKA is plain HTML, CSS and JavaScript, hosted on GitHub Pages.
 
 - Currently learning **MongoDB, Express, React and Node.js (MERN)**
 - Practicing **data structures and algorithms in C++**
@@ -42,14 +42,9 @@ I'm a recent graduate looking for entry-level **software engineer** and **web de
 ## Featured Projects
 
 ### 🩺 [DermaCareAI](https://github.com/aaditya-kanthed/ai-skin-disease-prediction)
-Web app that checks a skin photo with one of two models:
+Skin-health web app built with Flask and MySQL. Users upload a skin photo, get a result with plain-English care tips, and keep a private history of past checks. It also has Chart.js charts, CSV and Excel export, optional Google sign-in, and light and dark themes.
 
-- **Mole or spot checker:** 7 conditions, including melanoma and basal cell carcinoma, trained on HAM10000 (10,015 dermoscopic images)
-- **Rash checker:** 8 conditions such as acne and eczema, with 84% balanced accuracy in 5-fold cross-validation
-
-Every result comes with a Grad-CAM heatmap of where the model looked, and the app answers "not sure" when its confidence is low. Users keep a private history in MySQL with Chart.js charts, CSV and Excel export, and optional Google sign-in.
-
-`Python` `Flask` `MySQL` `TensorFlow/Keras` `OpenCV` `scikit-learn` `Tailwind CSS` `Chart.js` `pytest`
+`Python` `Flask` `MySQL` `Tailwind CSS` `Chart.js` `pytest`
 > Educational project, not a medical device.
 
 ### 🍛 [ZAYKA: Vegetarian Food Ordering](https://github.com/aaditya-kanthed/zayka-food) · [Live demo](https://aaditya-kanthed.github.io/zayka-food/)
