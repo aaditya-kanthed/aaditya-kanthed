@@ -47,6 +47,7 @@ I'm a recent graduate looking for entry-level **software engineer** and **web de
 ## Featured Projects
 
 ### 🗂️ [HireTrack: Interview Process Tracking System](https://github.com/aaditya-kanthed/hiretrack)
+[![Live demo](https://img.shields.io/badge/Live_demo-Open_site-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://interviewtracker-hire.duckdns.org/index.html)
 Web app that moves job candidates through five interview stages, from profiling to the HR round. HR staff post jobs, schedule interviews and make the final call. Panel members see only their assigned interviews and submit feedback once, while candidates apply with a PDF resume and track their status.
 
 `Node.js` `Express` `PostgreSQL` `Prisma` `JWT` `Tailwind CSS` `Jest`
