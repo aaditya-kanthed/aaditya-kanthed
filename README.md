@@ -43,6 +43,11 @@ I'm a recent graduate looking for entry-level **software engineer** and **web de
 
 ## Featured Projects
 
+### 🗂️ [HireTrack: Interview Process Tracking System](https://github.com/aaditya-kanthed/hiretrack)
+Web app that moves job candidates through five interview stages, from profiling to the HR round. HR staff post jobs, schedule interviews and make the final call. Panel members see only their assigned interviews and submit feedback once, while candidates apply with a PDF resume and track their status.
+
+`Node.js` `Express` `PostgreSQL` `Prisma` `JWT` `Tailwind CSS` `Jest`
+
 ### 🩺 [DermaCareAI](https://github.com/aaditya-kanthed/ai-skin-disease-prediction)
 Skin-health web app built with Flask and MySQL. Users upload a skin photo, get a result with plain-English care tips, and keep a private history of past checks. It also has Chart.js charts, CSV and Excel export, optional Google sign-in, and light and dark themes.
 
